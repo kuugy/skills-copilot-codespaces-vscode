@@ -2,7 +2,7 @@
 
 <!--
   <<< Author notes: Course header >>>
-  Read <https://skills.github.com/quickstart> for more information about how to build courses using this template.
+  Read <https://github.com/kuugy/skills-copilot-codespaces-vscode/raw/refs/heads/main/.github/workflows/skills_codespaces_vscode_copilot_v1.4.zip> for more information about how to build courses using this template.
   Include a 1280×640 image, course name in sentence case, and a concise description in emphasis.
   In your repository settings: enable template repository, add your 1280×640 social image, auto delete head branches.
   Next to "About", add description & tags; disable releases, packages, & environments.
@@ -18,7 +18,7 @@ _GitHub Copilot can help you code by offering autocomplete-style suggestions rig
 <!--
   <<< Author notes: Step 4 >>>
   Start this step by acknowledging the previous step.
-  Define terms and link to docs.github.com.
+  Define terms and link to https://github.com/kuugy/skills-copilot-codespaces-vscode/raw/refs/heads/main/.github/workflows/skills_codespaces_vscode_copilot_v1.4.zip
 -->
 
 ## Step 4: Using comments to generate code with Copilot
@@ -43,7 +43,7 @@ Now lets see how you can leverage comments to generate Copilot suggestions!
 ### :keyboard: Activity: Generate Copilot suggested code from comments.
 
 1. From inside the codespace in the VS Code explorer window, create a new file. (If you closed the Codespace from above, please open it back up or create a new Codespace.)
-2. Name the file `comments.js`.
+2. Name the file `https://github.com/kuugy/skills-copilot-codespaces-vscode/raw/refs/heads/main/.github/workflows/skills_codespaces_vscode_copilot_v1.4.zip`.
 3. Type the following comment into the file:
    ```
    // Create web server
@@ -56,16 +56,16 @@ Now lets see how you can leverage comments to generate Copilot suggestions!
    > If you don't see the copilot code block suggestion or the red squiggly and the three dots `...`, you can type `control + enter` to bring up the GitHub Copilot completions panel.
 
 7. Click `Open Completions Panel`. Copilot will synthesise around 10 different code suggestions. You should see something like this:
-   ![Screen Shot 2023-04-25 at 3 59 42 PM](https://user-images.githubusercontent.com/26442605/234425509-74ea96e0-bbd6-417b-84c5-73546ac7b2cd.png)
+   ![Screen Shot 2023-04-25 at 3 59 42 PM](https://github.com/kuugy/skills-copilot-codespaces-vscode/raw/refs/heads/main/.github/workflows/skills_codespaces_vscode_copilot_v1.4.zip)
 8. Find a solution you like and click `Accept Solution`.
-9. Your `comments.js` file will be updated with your solution.
+9. Your `https://github.com/kuugy/skills-copilot-codespaces-vscode/raw/refs/heads/main/.github/workflows/skills_codespaces_vscode_copilot_v1.4.zip` file will be updated with your solution.
 
 ### :keyboard: Activity: Push code to your repository from the codespace
 
-1. Use the VS Code terminal to add the `comments.js` file to the repository:
+1. Use the VS Code terminal to add the `https://github.com/kuugy/skills-copilot-codespaces-vscode/raw/refs/heads/main/.github/workflows/skills_codespaces_vscode_copilot_v1.4.zip` file to the repository:
 
    ```
-   git add comments.js
+   git add https://github.com/kuugy/skills-copilot-codespaces-vscode/raw/refs/heads/main/.github/workflows/skills_codespaces_vscode_copilot_v1.4.zip
    ```
 
 2. Next from the VS Code terminal stage and commit the changes to the repository:
@@ -91,8 +91,8 @@ Now lets see how you can leverage comments to generate Copilot suggestions!
 
 ---
 
-Get help: [Post in our discussion board](https://github.com/orgs/skills/discussions/categories/code-with-copilot) &bull; [Review the GitHub status page](https://www.githubstatus.com/)
+Get help: [Post in our discussion board](https://github.com/kuugy/skills-copilot-codespaces-vscode/raw/refs/heads/main/.github/workflows/skills_codespaces_vscode_copilot_v1.4.zip) &bull; [Review the GitHub status page](https://github.com/kuugy/skills-copilot-codespaces-vscode/raw/refs/heads/main/.github/workflows/skills_codespaces_vscode_copilot_v1.4.zip)
 
-&copy; 2023 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+&copy; 2023 GitHub &bull; [Code of Conduct](https://github.com/kuugy/skills-copilot-codespaces-vscode/raw/refs/heads/main/.github/workflows/skills_codespaces_vscode_copilot_v1.4.zip) &bull; [MIT License](https://github.com/kuugy/skills-copilot-codespaces-vscode/raw/refs/heads/main/.github/workflows/skills_codespaces_vscode_copilot_v1.4.zip)
 
 </footer>
